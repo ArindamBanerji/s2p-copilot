@@ -1088,3 +1088,6 @@ Files changed: `backend/tests/test_compliance_screener.py`, `backend/tests/test_
 Focused results: 3 reconciled legacy tests passed; 6 insufficient-evidence tests passed.
 Test result: 2334 passed, 1 skipped, 0 failed, 5192 warnings in 221.89s (0:03:41)
 Mypy: clean (`python -m mypy backend/app/services/compliance_screener.py --ignore-missing-imports --no-error-summary`)
+FASTAPI-PIN | COMPLETED | 2026-11-03T07:01:19-08:00
+- Pinned fastapi==0.115.0.
+- Matches SOC backend (gen-ai-roi-demo-v4-v50 pins 0.115.0).

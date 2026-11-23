@@ -60,6 +60,7 @@ class _VLDKDecisionConnection:
         if profile is not None and resolve_profile(profile, domain="s2p") == "production":
             raise RuntimeError("Production K-utility persistence must use the graph-backed store")
         self.conn = sqlite3.connect(path, check_same_thread=False)
+        self.conn.execute("PRAGMA journal_mode=WAL")
 
 
 def _create_vld_k_store(path: Path, dimensions: int, *, profile: str | None = None) -> KUtilityStore:

@@ -1,0 +1,122 @@
+[
+  {
+    "supplier_id": "supplier-national-pdc",
+    "name": "National PDC",
+    "type": "OEM",
+    "fill_rate": 0.99,
+    "lead_days": 2,
+    "quality_return_rate": 0.01,
+    "provenance": "synthetic"
+  },
+  {
+    "supplier_id": "supplier-regional-pdc",
+    "name": "Regional PDC",
+    "type": "OEM",
+    "fill_rate": 0.96,
+    "lead_days": 1,
+    "quality_return_rate": 0.012,
+    "provenance": "synthetic"
+  },
+  {
+    "supplier_id": "supplier-metro-express",
+    "name": "Metro Express",
+    "type": "aftermarket",
+    "fill_rate": 0.94,
+    "lead_days": 0.25,
+    "quality_return_rate": 0.03,
+    "provenance": "synthetic"
+  },
+  {
+    "supplier_id": "supplier-value-brake",
+    "name": "Value Brake",
+    "type": "aftermarket",
+    "fill_rate": 0.94,
+    "lead_days": 1,
+    "quality_return_rate": 0.08,
+    "provenance": "synthetic"
+  },
+  {
+    "supplier_id": "supplier-route-seven",
+    "name": "Route Seven",
+    "type": "aftermarket",
+    "fill_rate": 0.91,
+    "lead_days": 2,
+    "quality_return_rate": 0.028,
+    "provenance": "synthetic"
+  },
+  {
+    "supplier_id": "supplier-cornerstone",
+    "name": "Cornerstone",
+    "type": "aftermarket",
+    "fill_rate": 0.88,
+    "lead_days": 3,
+    "quality_return_rate": 0.042,
+    "provenance": "synthetic"
+  },
+  {
+    "supplier_id": "supplier-precision",
+    "name": "Precision",
+    "type": "specialty",
+    "fill_rate": 0.85,
+    "lead_days": 5,
+    "quality_return_rate": 0.015,
+    "provenance": "synthetic"
+  },
+  {
+    "supplier_id": "supplier-copperline",
+    "name": "Copperline",
+    "type": "electrical",
+    "fill_rate": 0.82,
+    "lead_days": 2,
+    "quality_return_rate": 0.03,
+    "provenance": "synthetic",
+    "fill_history": [
+      {
+        "period": "prior",
+        "filled": 38,
+        "ordered": 40
+      },
+      {
+        "period": "recent",
+        "filled": 41,
+        "ordered": 50
+      }
+    ]
+  },
+  {
+    "supplier_id": "supplier-union-reman",
+    "name": "Union Reman",
+    "type": "exchange",
+    "fill_rate": 0.9,
+    "lead_days": 3,
+    "quality_return_rate": 0.04,
+    "provenance": "synthetic"
+  },
+  {
+    "supplier_id": "supplier-lakeside",
+    "name": "Lakeside",
+    "type": "dealer wholesale",
+    "fill_rate": 0.93,
+    "lead_days": 0.5,
+    "quality_return_rate": 0.024,
+    "provenance": "synthetic"
+  },
+  {
+    "supplier_id": "supplier-northern",
+    "name": "Northern",
+    "type": "tire distributor",
+    "fill_rate": 0.92,
+    "lead_days": 2,
+    "quality_return_rate": 0.02,
+    "provenance": "synthetic"
+  },
+  {
+    "supplier_id": "supplier-new-local",
+    "name": "New Local",
+    "type": "regional",
+    "fill_rate": null,
+    "lead_days": null,
+    "quality_return_rate": null,
+    "provenance": "synthetic"
+  }
+]

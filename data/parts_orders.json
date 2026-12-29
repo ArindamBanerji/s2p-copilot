@@ -1,0 +1,1390 @@
+{
+  "catalog": [
+    {
+      "part_number": "BRA-001",
+      "description": "Front OE pad kit",
+      "category": "brakes",
+      "unit_cost": 75
+    },
+    {
+      "part_number": "BRA-002",
+      "description": "Front ceramic pad kit",
+      "category": "brakes",
+      "unit_cost": 48
+    },
+    {
+      "part_number": "BRA-003",
+      "description": "Rear pad kit",
+      "category": "brakes",
+      "unit_cost": 52
+    },
+    {
+      "part_number": "BRA-004",
+      "description": "Ventilated front rotor",
+      "category": "brakes",
+      "unit_cost": 88
+    },
+    {
+      "part_number": "BRA-005",
+      "description": "Rear rotor",
+      "category": "brakes",
+      "unit_cost": 64
+    },
+    {
+      "part_number": "FIL-001",
+      "description": "Spin-on oil filter",
+      "category": "filters",
+      "unit_cost": 5.5
+    },
+    {
+      "part_number": "FIL-002",
+      "description": "Cartridge oil filter",
+      "category": "filters",
+      "unit_cost": 8
+    },
+    {
+      "part_number": "FIL-003",
+      "description": "Cabin pollen filter",
+      "category": "filters",
+      "unit_cost": 18
+    },
+    {
+      "part_number": "FIL-004",
+      "description": "Engine air filter",
+      "category": "filters",
+      "unit_cost": 15
+    },
+    {
+      "part_number": "FIL-005",
+      "description": "Diesel fuel filter",
+      "category": "filters",
+      "unit_cost": 17
+    },
+    {
+      "part_number": "ELE-001",
+      "description": "Reman alternator",
+      "category": "electrical",
+      "unit_cost": 202.49
+    },
+    {
+      "part_number": "ELE-002",
+      "description": "New alternator",
+      "category": "electrical",
+      "unit_cost": 379
+    },
+    {
+      "part_number": "ELE-003",
+      "description": "Reman starter",
+      "category": "electrical",
+      "unit_cost": 159
+    },
+    {
+      "part_number": "ELE-004",
+      "description": "AGM battery",
+      "category": "electrical",
+      "unit_cost": 212
+    },
+    {
+      "part_number": "ELE-005",
+      "description": "Wheel-speed sensor",
+      "category": "electrical",
+      "unit_cost": 48
+    },
+    {
+      "part_number": "BOD-001",
+      "description": "Headlamp assembly",
+      "category": "body",
+      "unit_cost": 225
+    },
+    {
+      "part_number": "BOD-002",
+      "description": "Mirror housing",
+      "category": "body",
+      "unit_cost": 119
+    },
+    {
+      "part_number": "BOD-003",
+      "description": "Bumper retainer",
+      "category": "body",
+      "unit_cost": 12
+    },
+    {
+      "part_number": "BOD-004",
+      "description": "Fender liner",
+      "category": "body",
+      "unit_cost": 69
+    },
+    {
+      "part_number": "BOD-005",
+      "description": "Door handle",
+      "category": "body",
+      "unit_cost": 55
+    },
+    {
+      "part_number": "FLU-001",
+      "description": "0W-20 engine oil quart",
+      "category": "fluids",
+      "unit_cost": 8
+    },
+    {
+      "part_number": "FLU-002",
+      "description": "ATF quart",
+      "category": "fluids",
+      "unit_cost": 9
+    },
+    {
+      "part_number": "FLU-003",
+      "description": "Premix coolant gallon",
+      "category": "fluids",
+      "unit_cost": 18
+    },
+    {
+      "part_number": "FLU-004",
+      "description": "DOT 4 brake fluid bottle",
+      "category": "fluids",
+      "unit_cost": 7
+    },
+    {
+      "part_number": "FLU-005",
+      "description": "Gear oil quart",
+      "category": "fluids",
+      "unit_cost": 13
+    },
+    {
+      "part_number": "TIR-001",
+      "description": "All-season 205/55R16",
+      "category": "tires",
+      "unit_cost": 122
+    },
+    {
+      "part_number": "TIR-002",
+      "description": "Touring 215/60R16",
+      "category": "tires",
+      "unit_cost": 139
+    },
+    {
+      "part_number": "TIR-003",
+      "description": "SUV 235/65R17",
+      "category": "tires",
+      "unit_cost": 176
+    },
+    {
+      "part_number": "TIR-004",
+      "description": "Winter 225/65R17",
+      "category": "tires",
+      "unit_cost": 159
+    },
+    {
+      "part_number": "TIR-005",
+      "description": "LT all-terrain 265/70R17",
+      "category": "tires",
+      "unit_cost": 229
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "PO-001",
+      "part": "BRA-001",
+      "category": "brakes",
+      "supplier_id": "supplier-national-pdc",
+      "quantity": 4,
+      "customer_type": "retail",
+      "factors": {
+        "price_variance": 0.114,
+        "lead_time": 0.184,
+        "fill_rate": 0.01,
+        "quality_return": 0.1,
+        "margin_impact": 0.055
+      },
+      "ground_truth": "order",
+      "quotes": [
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-01T08:00:00Z",
+          "unit_cost": 79.27,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-regional-pdc",
+          "quoted_at": "2026-11-01T08:00:00Z",
+          "unit_cost": 75.75,
+          "lead_days": 1
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-01T08:00:00Z",
+          "unit_cost": 75.75,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.99,
+        "mature_quality_return_rate": 0.01
+      }
+    },
+    {
+      "order_id": "PO-002",
+      "part": "BRA-002",
+      "category": "brakes",
+      "supplier_id": "supplier-route-seven",
+      "quantity": 3,
+      "customer_type": "retail",
+      "factors": {
+        "price_variance": 0.444,
+        "lead_time": 0.507,
+        "fill_rate": 0.09,
+        "quality_return": 0.28,
+        "margin_impact": 0.43
+      },
+      "ground_truth": "review",
+      "quotes": [
+        {
+          "supplier_id": "supplier-route-seven",
+          "quoted_at": "2026-11-02T08:00:00Z",
+          "unit_cost": 58.66,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-02T08:00:00Z",
+          "unit_cost": 48.48,
+          "lead_days": 2
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.91,
+        "mature_quality_return_rate": 0.028
+      }
+    },
+    {
+      "order_id": "PO-003",
+      "part": "BRA-003",
+      "category": "brakes",
+      "supplier_id": "supplier-copperline",
+      "quantity": 2,
+      "customer_type": "retail",
+      "factors": {
+        "price_variance": 0.683,
+        "lead_time": 0.83,
+        "fill_rate": 0.18,
+        "quality_return": 0.64,
+        "margin_impact": 0.603
+      },
+      "ground_truth": "alternate",
+      "quotes": [
+        {
+          "supplier_id": "supplier-copperline",
+          "quoted_at": "2026-11-03T08:00:00Z",
+          "unit_cost": 69.76,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-03T08:00:00Z",
+          "unit_cost": 52.52,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-03T08:00:00Z",
+          "unit_cost": 52.52,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.82,
+        "mature_quality_return_rate": 0.064
+      }
+    },
+    {
+      "order_id": "PO-004",
+      "part": "BRA-004",
+      "category": "brakes",
+      "supplier_id": "supplier-route-seven",
+      "quantity": 6,
+      "customer_type": "retail",
+      "factors": {
+        "price_variance": 0.249,
+        "lead_time": 0.741,
+        "fill_rate": 0.09,
+        "quality_return": 0.28,
+        "margin_impact": 0.847
+      },
+      "ground_truth": "hold",
+      "quotes": [
+        {
+          "supplier_id": "supplier-route-seven",
+          "quoted_at": "2026-11-04T08:00:00Z",
+          "unit_cost": 98.96,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-04T08:00:00Z",
+          "unit_cost": 88.88,
+          "lead_days": 2
+        }
+      ],
+      "seasonal": true,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.91,
+        "mature_quality_return_rate": 0.028
+      }
+    },
+    {
+      "order_id": "PO-005",
+      "part": "BRA-005",
+      "category": "brakes",
+      "supplier_id": "supplier-regional-pdc",
+      "quantity": 4,
+      "customer_type": "fleet",
+      "factors": {
+        "price_variance": 0.088,
+        "lead_time": 0.184,
+        "fill_rate": 0.04,
+        "quality_return": 0.12,
+        "margin_impact": 0.093
+      },
+      "ground_truth": "order",
+      "quotes": [
+        {
+          "supplier_id": "supplier-regional-pdc",
+          "quoted_at": "2026-11-05T08:00:00Z",
+          "unit_cost": 66.82,
+          "lead_days": 1
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-05T08:00:00Z",
+          "unit_cost": 64.64,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-05T08:00:00Z",
+          "unit_cost": 64.64,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.96,
+        "mature_quality_return_rate": 0.012
+      }
+    },
+    {
+      "order_id": "PO-006",
+      "part": "BRA-001",
+      "category": "brakes",
+      "supplier_id": "supplier-cornerstone",
+      "quantity": 3,
+      "customer_type": "fleet",
+      "factors": {
+        "price_variance": 0.58,
+        "lead_time": 0.69,
+        "fill_rate": 0.12,
+        "quality_return": 0.56,
+        "margin_impact": 0.55
+      },
+      "ground_truth": "review",
+      "quotes": [
+        {
+          "supplier_id": "supplier-cornerstone",
+          "quoted_at": "2026-11-06T08:00:00Z",
+          "unit_cost": 96.75,
+          "lead_days": 3
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-06T08:00:00Z",
+          "unit_cost": 75.75,
+          "lead_days": 2,
+          "fitment_status": "pending"
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.88,
+        "mature_quality_return_rate": 0.056
+      },
+      "review_reason": "Alternate quote requires buyer confirmation of axle fitment."
+    },
+    {
+      "order_id": "PO-007",
+      "part": "BRA-002",
+      "category": "brakes",
+      "supplier_id": "supplier-value-brake",
+      "quantity": 2,
+      "customer_type": "fleet",
+      "factors": {
+        "price_variance": 0.745,
+        "lead_time": 0.883,
+        "fill_rate": 0.18,
+        "quality_return": 0.8,
+        "margin_impact": 0.606
+      },
+      "ground_truth": "alternate",
+      "quotes": [
+        {
+          "supplier_id": "supplier-value-brake",
+          "quoted_at": "2026-11-07T08:00:00Z",
+          "unit_cost": 65.88,
+          "lead_days": 1
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-07T08:00:00Z",
+          "unit_cost": 48.48,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-07T08:00:00Z",
+          "unit_cost": 48.48,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.82,
+        "mature_quality_return_rate": 0.08
+      }
+    },
+    {
+      "order_id": "PO-008",
+      "part": "BRA-003",
+      "category": "brakes",
+      "supplier_id": "supplier-cornerstone",
+      "quantity": 6,
+      "customer_type": "fleet",
+      "factors": {
+        "price_variance": 0.225,
+        "lead_time": 0.765,
+        "fill_rate": 0.12,
+        "quality_return": 0.42,
+        "margin_impact": 0.855
+      },
+      "ground_truth": "hold",
+      "quotes": [
+        {
+          "supplier_id": "supplier-cornerstone",
+          "quoted_at": "2026-11-08T08:00:00Z",
+          "unit_cost": 57.85,
+          "lead_days": 3
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-08T08:00:00Z",
+          "unit_cost": 52.52,
+          "lead_days": 2
+        }
+      ],
+      "seasonal": true,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.88,
+        "mature_quality_return_rate": 0.042
+      }
+    },
+    {
+      "order_id": "PO-009",
+      "part": "BRA-004",
+      "category": "brakes",
+      "supplier_id": "supplier-lakeside",
+      "quantity": 4,
+      "customer_type": "internal",
+      "factors": {
+        "price_variance": 0.051,
+        "lead_time": 0.192,
+        "fill_rate": 0.07,
+        "quality_return": 0.24,
+        "margin_impact": 0.132
+      },
+      "ground_truth": "order",
+      "quotes": [
+        {
+          "supplier_id": "supplier-lakeside",
+          "quoted_at": "2026-11-09T08:00:00Z",
+          "unit_cost": 90.24,
+          "lead_days": 0.5
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-09T08:00:00Z",
+          "unit_cost": 88.88,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-09T08:00:00Z",
+          "unit_cost": 88.88,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.93,
+        "mature_quality_return_rate": 0.024
+      }
+    },
+    {
+      "order_id": "PO-010",
+      "part": "BRA-005",
+      "category": "brakes",
+      "supplier_id": "supplier-union-reman",
+      "quantity": 3,
+      "customer_type": "internal",
+      "factors": {
+        "price_variance": 0.421,
+        "lead_time": 0.526,
+        "fill_rate": 0.1,
+        "quality_return": 0.4,
+        "margin_impact": 0.367
+      },
+      "ground_truth": "review",
+      "quotes": [
+        {
+          "supplier_id": "supplier-union-reman",
+          "quoted_at": "2026-11-10T08:00:00Z",
+          "unit_cost": 77.47,
+          "lead_days": 3
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-10T08:00:00Z",
+          "unit_cost": 64.64,
+          "lead_days": 2
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.9,
+        "mature_quality_return_rate": 0.04
+      }
+    },
+    {
+      "order_id": "PO-011",
+      "part": "BRA-001",
+      "category": "brakes",
+      "supplier_id": "supplier-copperline",
+      "quantity": 2,
+      "customer_type": "internal",
+      "factors": {
+        "price_variance": 0.739,
+        "lead_time": 0.876,
+        "fill_rate": 0.18,
+        "quality_return": 0.64,
+        "margin_impact": 0.668
+      },
+      "ground_truth": "alternate",
+      "quotes": [
+        {
+          "supplier_id": "supplier-copperline",
+          "quoted_at": "2026-11-11T08:00:00Z",
+          "unit_cost": 102.71,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-11T08:00:00Z",
+          "unit_cost": 75.75,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-11T08:00:00Z",
+          "unit_cost": 75.75,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.82,
+        "mature_quality_return_rate": 0.064
+      }
+    },
+    {
+      "order_id": "PO-012",
+      "part": "BRA-002",
+      "category": "brakes",
+      "supplier_id": "supplier-route-seven",
+      "quantity": 6,
+      "customer_type": "internal",
+      "factors": {
+        "price_variance": 0.222,
+        "lead_time": 0.744,
+        "fill_rate": 0.09,
+        "quality_return": 0.28,
+        "margin_impact": 0.877
+      },
+      "ground_truth": "hold",
+      "quotes": [
+        {
+          "supplier_id": "supplier-route-seven",
+          "quoted_at": "2026-11-12T08:00:00Z",
+          "unit_cost": 53.33,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-12T08:00:00Z",
+          "unit_cost": 48.48,
+          "lead_days": 2
+        }
+      ],
+      "seasonal": true,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.91,
+        "mature_quality_return_rate": 0.028
+      }
+    },
+    {
+      "order_id": "PO-013",
+      "part": "BRA-003",
+      "category": "brakes",
+      "supplier_id": "supplier-national-pdc",
+      "quantity": 4,
+      "customer_type": "warranty",
+      "factors": {
+        "price_variance": 0.111,
+        "lead_time": 0.196,
+        "fill_rate": 0.01,
+        "quality_return": 0.1,
+        "margin_impact": 0.091
+      },
+      "ground_truth": "order",
+      "quotes": [
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-13T08:00:00Z",
+          "unit_cost": 54.89,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-regional-pdc",
+          "quoted_at": "2026-11-13T08:00:00Z",
+          "unit_cost": 52.52,
+          "lead_days": 1
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-13T08:00:00Z",
+          "unit_cost": 52.52,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.99,
+        "mature_quality_return_rate": 0.01
+      }
+    },
+    {
+      "order_id": "PO-014",
+      "part": "BRA-004",
+      "category": "brakes",
+      "supplier_id": "supplier-route-seven",
+      "quantity": 3,
+      "customer_type": "retail",
+      "factors": {
+        "price_variance": 0.446,
+        "lead_time": 0.583,
+        "fill_rate": 0.09,
+        "quality_return": 0.28,
+        "margin_impact": 0.395
+      },
+      "ground_truth": "review",
+      "quotes": [
+        {
+          "supplier_id": "supplier-route-seven",
+          "quoted_at": "2026-11-14T08:00:00Z",
+          "unit_cost": 107.62,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-14T08:00:00Z",
+          "unit_cost": 88.88,
+          "lead_days": 2
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.91,
+        "mature_quality_return_rate": 0.028
+      }
+    },
+    {
+      "order_id": "PO-015",
+      "part": "BRA-005",
+      "category": "brakes",
+      "supplier_id": "supplier-value-brake",
+      "quantity": 2,
+      "customer_type": "retail",
+      "factors": {
+        "price_variance": 0.693,
+        "lead_time": 0.85,
+        "fill_rate": 0.18,
+        "quality_return": 0.8,
+        "margin_impact": 0.635
+      },
+      "ground_truth": "alternate",
+      "quotes": [
+        {
+          "supplier_id": "supplier-value-brake",
+          "quoted_at": "2026-11-15T08:00:00Z",
+          "unit_cost": 86.18,
+          "lead_days": 1
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-15T08:00:00Z",
+          "unit_cost": 64.64,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-15T08:00:00Z",
+          "unit_cost": 64.64,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.82,
+        "mature_quality_return_rate": 0.08
+      }
+    },
+    {
+      "order_id": "PO-016",
+      "part": "BRA-001",
+      "category": "brakes",
+      "supplier_id": "supplier-cornerstone",
+      "quantity": 6,
+      "customer_type": "retail",
+      "factors": {
+        "price_variance": 0.283,
+        "lead_time": 0.785,
+        "fill_rate": 0.12,
+        "quality_return": 0.42,
+        "margin_impact": 0.91
+      },
+      "ground_truth": "hold",
+      "quotes": [
+        {
+          "supplier_id": "supplier-cornerstone",
+          "quoted_at": "2026-11-16T08:00:00Z",
+          "unit_cost": 85.61,
+          "lead_days": 3
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-16T08:00:00Z",
+          "unit_cost": 75.75,
+          "lead_days": 2
+        }
+      ],
+      "seasonal": true,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.88,
+        "mature_quality_return_rate": 0.042
+      }
+    },
+    {
+      "order_id": "PO-017",
+      "part": "BRA-002",
+      "category": "brakes",
+      "supplier_id": "supplier-regional-pdc",
+      "quantity": 4,
+      "customer_type": "retail",
+      "factors": {
+        "price_variance": 0.132,
+        "lead_time": 0.218,
+        "fill_rate": 0.04,
+        "quality_return": 0.12,
+        "margin_impact": 0.099
+      },
+      "ground_truth": "order",
+      "quotes": [
+        {
+          "supplier_id": "supplier-regional-pdc",
+          "quoted_at": "2026-11-17T08:00:00Z",
+          "unit_cost": 51.17,
+          "lead_days": 1
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-17T08:00:00Z",
+          "unit_cost": 48.48,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-17T08:00:00Z",
+          "unit_cost": 48.48,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.96,
+        "mature_quality_return_rate": 0.012
+      }
+    },
+    {
+      "order_id": "PO-018",
+      "part": "BRA-003",
+      "category": "brakes",
+      "supplier_id": "supplier-cornerstone",
+      "quantity": 3,
+      "customer_type": "retail",
+      "factors": {
+        "price_variance": 0.58,
+        "lead_time": 0.7,
+        "fill_rate": 0.12,
+        "quality_return": 0.57,
+        "margin_impact": 0.55
+      },
+      "ground_truth": "review",
+      "quotes": [
+        {
+          "supplier_id": "supplier-cornerstone",
+          "quoted_at": "2026-11-18T08:00:00Z",
+          "unit_cost": 67.08,
+          "lead_days": 3
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-18T08:00:00Z",
+          "unit_cost": 52.52,
+          "lead_days": 2,
+          "fitment_status": "pending"
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.88,
+        "mature_quality_return_rate": 0.057
+      },
+      "review_reason": "Alternate quote requires buyer confirmation of axle fitment."
+    },
+    {
+      "order_id": "PO-019",
+      "part": "BRA-004",
+      "category": "brakes",
+      "supplier_id": "supplier-copperline",
+      "quantity": 2,
+      "customer_type": "retail",
+      "factors": {
+        "price_variance": 0.679,
+        "lead_time": 0.896,
+        "fill_rate": 0.18,
+        "quality_return": 0.64,
+        "margin_impact": 0.681
+      },
+      "ground_truth": "alternate",
+      "quotes": [
+        {
+          "supplier_id": "supplier-copperline",
+          "quoted_at": "2026-11-19T08:00:00Z",
+          "unit_cost": 117.88,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-19T08:00:00Z",
+          "unit_cost": 88.88,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-19T08:00:00Z",
+          "unit_cost": 88.88,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.82,
+        "mature_quality_return_rate": 0.064
+      }
+    },
+    {
+      "order_id": "PO-020",
+      "part": "BRA-005",
+      "category": "brakes",
+      "supplier_id": "supplier-route-seven",
+      "quantity": 6,
+      "customer_type": "retail",
+      "factors": {
+        "price_variance": 0.295,
+        "lead_time": 0.785,
+        "fill_rate": 0.09,
+        "quality_return": 0.28,
+        "margin_impact": 0.862
+      },
+      "ground_truth": "hold",
+      "quotes": [
+        {
+          "supplier_id": "supplier-route-seven",
+          "quoted_at": "2026-11-20T08:00:00Z",
+          "unit_cost": 73.44,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-20T08:00:00Z",
+          "unit_cost": 64.64,
+          "lead_days": 2
+        }
+      ],
+      "seasonal": true,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.91,
+        "mature_quality_return_rate": 0.028
+      }
+    },
+    {
+      "order_id": "PO-021",
+      "part": "FIL-001",
+      "category": "filters",
+      "supplier_id": "supplier-lakeside",
+      "quantity": 4,
+      "customer_type": "fleet",
+      "factors": {
+        "price_variance": 0.132,
+        "lead_time": 0.187,
+        "fill_rate": 0.07,
+        "quality_return": 0.24,
+        "margin_impact": 0.06
+      },
+      "ground_truth": "order",
+      "quotes": [
+        {
+          "supplier_id": "supplier-lakeside",
+          "quoted_at": "2026-11-21T08:00:00Z",
+          "unit_cost": 5.86,
+          "lead_days": 0.5
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-21T08:00:00Z",
+          "unit_cost": 5.55,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-21T08:00:00Z",
+          "unit_cost": 5.55,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.93,
+        "mature_quality_return_rate": 0.024
+      }
+    },
+    {
+      "order_id": "PO-022",
+      "part": "FIL-002",
+      "category": "filters",
+      "supplier_id": "supplier-union-reman",
+      "quantity": 3,
+      "customer_type": "fleet",
+      "factors": {
+        "price_variance": 0.468,
+        "lead_time": 0.55,
+        "fill_rate": 0.1,
+        "quality_return": 0.4,
+        "margin_impact": 0.441
+      },
+      "ground_truth": "review",
+      "quotes": [
+        {
+          "supplier_id": "supplier-union-reman",
+          "quoted_at": "2026-11-22T08:00:00Z",
+          "unit_cost": 9.87,
+          "lead_days": 3
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-22T08:00:00Z",
+          "unit_cost": 8.08,
+          "lead_days": 2
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.9,
+        "mature_quality_return_rate": 0.04
+      }
+    },
+    {
+      "order_id": "PO-023",
+      "part": "ELE-003",
+      "category": "electrical",
+      "supplier_id": "supplier-value-brake",
+      "quantity": 2,
+      "customer_type": "fleet",
+      "factors": {
+        "price_variance": 0.662,
+        "lead_time": 0.842,
+        "fill_rate": 0.18,
+        "quality_return": 0.8,
+        "margin_impact": 0.616
+      },
+      "ground_truth": "alternate",
+      "quotes": [
+        {
+          "supplier_id": "supplier-value-brake",
+          "quoted_at": "2026-11-23T08:00:00Z",
+          "unit_cost": 211.63,
+          "lead_days": 1
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-23T08:00:00Z",
+          "unit_cost": 160.59,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-23T08:00:00Z",
+          "unit_cost": 160.59,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.82,
+        "mature_quality_return_rate": 0.08
+      }
+    },
+    {
+      "order_id": "PO-024",
+      "part": "ELE-004",
+      "category": "electrical",
+      "supplier_id": "supplier-cornerstone",
+      "quantity": 6,
+      "customer_type": "fleet",
+      "factors": {
+        "price_variance": 0.216,
+        "lead_time": 0.815,
+        "fill_rate": 0.12,
+        "quality_return": 0.42,
+        "margin_impact": 0.891
+      },
+      "ground_truth": "hold",
+      "quotes": [
+        {
+          "supplier_id": "supplier-cornerstone",
+          "quoted_at": "2026-11-24T08:00:00Z",
+          "unit_cost": 234.9,
+          "lead_days": 3
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-24T08:00:00Z",
+          "unit_cost": 214.12,
+          "lead_days": 2
+        }
+      ],
+      "seasonal": true,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.88,
+        "mature_quality_return_rate": 0.042
+      }
+    },
+    {
+      "order_id": "PO-025",
+      "part": "BOD-005",
+      "category": "body",
+      "supplier_id": "supplier-national-pdc",
+      "quantity": 4,
+      "customer_type": "internal",
+      "factors": {
+        "price_variance": 0.083,
+        "lead_time": 0.188,
+        "fill_rate": 0.01,
+        "quality_return": 0.1,
+        "margin_impact": 0.073
+      },
+      "ground_truth": "order",
+      "quotes": [
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-25T08:00:00Z",
+          "unit_cost": 57.28,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-regional-pdc",
+          "quoted_at": "2026-11-25T08:00:00Z",
+          "unit_cost": 55.55,
+          "lead_days": 1
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-25T08:00:00Z",
+          "unit_cost": 55.55,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.99,
+        "mature_quality_return_rate": 0.01
+      }
+    },
+    {
+      "order_id": "PO-026",
+      "part": "BOD-001",
+      "category": "body",
+      "supplier_id": "supplier-route-seven",
+      "quantity": 3,
+      "customer_type": "internal",
+      "factors": {
+        "price_variance": 0.479,
+        "lead_time": 0.526,
+        "fill_rate": 0.09,
+        "quality_return": 0.28,
+        "margin_impact": 0.382
+      },
+      "ground_truth": "review",
+      "quotes": [
+        {
+          "supplier_id": "supplier-route-seven",
+          "quoted_at": "2026-11-26T08:00:00Z",
+          "unit_cost": 278.89,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-26T08:00:00Z",
+          "unit_cost": 227.25,
+          "lead_days": 2
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.91,
+        "mature_quality_return_rate": 0.028
+      }
+    },
+    {
+      "order_id": "PO-027",
+      "part": "FLU-002",
+      "category": "fluids",
+      "supplier_id": "supplier-copperline",
+      "quantity": 2,
+      "customer_type": "internal",
+      "factors": {
+        "price_variance": 0.683,
+        "lead_time": 0.893,
+        "fill_rate": 0.18,
+        "quality_return": 0.64,
+        "margin_impact": 0.685
+      },
+      "ground_truth": "alternate",
+      "quotes": [
+        {
+          "supplier_id": "supplier-copperline",
+          "quoted_at": "2026-11-27T08:00:00Z",
+          "unit_cost": 12.07,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-27T08:00:00Z",
+          "unit_cost": 9.09,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-27T08:00:00Z",
+          "unit_cost": 9.09,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.82,
+        "mature_quality_return_rate": 0.064
+      }
+    },
+    {
+      "order_id": "PO-028",
+      "part": "FLU-003",
+      "category": "fluids",
+      "supplier_id": "supplier-route-seven",
+      "quantity": 6,
+      "customer_type": "internal",
+      "factors": {
+        "price_variance": 0.295,
+        "lead_time": 0.742,
+        "fill_rate": 0.09,
+        "quality_return": 0.28,
+        "margin_impact": 0.919
+      },
+      "ground_truth": "hold",
+      "quotes": [
+        {
+          "supplier_id": "supplier-route-seven",
+          "quoted_at": "2026-11-28T08:00:00Z",
+          "unit_cost": 20.66,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-28T08:00:00Z",
+          "unit_cost": 18.18,
+          "lead_days": 2
+        }
+      ],
+      "seasonal": true,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.91,
+        "mature_quality_return_rate": 0.028
+      }
+    },
+    {
+      "order_id": "PO-029",
+      "part": "TIR-004",
+      "category": "tires",
+      "supplier_id": "supplier-regional-pdc",
+      "quantity": 4,
+      "customer_type": "warranty",
+      "factors": {
+        "price_variance": 0.124,
+        "lead_time": 0.214,
+        "fill_rate": 0.04,
+        "quality_return": 0.12,
+        "margin_impact": 0.13
+      },
+      "ground_truth": "order",
+      "quotes": [
+        {
+          "supplier_id": "supplier-regional-pdc",
+          "quoted_at": "2026-11-29T08:00:00Z",
+          "unit_cost": 168.86,
+          "lead_days": 1
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-29T08:00:00Z",
+          "unit_cost": 160.59,
+          "lead_days": 2
+        },
+        {
+          "supplier_id": "supplier-metro-express",
+          "quoted_at": "2026-11-29T08:00:00Z",
+          "unit_cost": 160.59,
+          "lead_days": 0.25
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.96,
+        "mature_quality_return_rate": 0.012
+      }
+    },
+    {
+      "order_id": "PO-030",
+      "part": "TIR-005",
+      "category": "tires",
+      "supplier_id": "supplier-cornerstone",
+      "quantity": 3,
+      "customer_type": "retail",
+      "factors": {
+        "price_variance": 0.478,
+        "lead_time": 0.56,
+        "fill_rate": 0.12,
+        "quality_return": 0.42,
+        "margin_impact": 0.356
+      },
+      "ground_truth": "review",
+      "quotes": [
+        {
+          "supplier_id": "supplier-cornerstone",
+          "quoted_at": "2026-11-30T08:00:00Z",
+          "unit_cost": 283.73,
+          "lead_days": 3
+        },
+        {
+          "supplier_id": "supplier-national-pdc",
+          "quoted_at": "2026-11-30T08:00:00Z",
+          "unit_cost": 231.29,
+          "lead_days": 2
+        }
+      ],
+      "seasonal": false,
+      "provenance": "synthetic",
+      "incumbent_history": {
+        "basis": "synthetic supplier/application history",
+        "first_shipment_fill": 0.88,
+        "mature_quality_return_rate": 0.042
+      }
+    }
+  ]
+}

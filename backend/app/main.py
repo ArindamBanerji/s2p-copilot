@@ -30,6 +30,7 @@ from copilot_sdk.backend import (
     create_evolution_router,
     create_measurement_state_router,
 )
+from app.routers.parts import router as parts_router
 from copilot_sdk.auth import AuthMiddleware, create_auth_router
 from copilot_sdk.evolution import ScorerBackedProvider
 from copilot_sdk.backend.self_computation_router import mount_self_computation_router
@@ -598,6 +599,7 @@ app.include_router(
     dependencies=[Depends(investigation_budget_context)],
 )
 app.include_router(s2p_router)
+app.include_router(parts_router)
 app.include_router(create_budget_allocation_router())
 app.include_router(create_proposal_router(app.state.proposal_service))
 app.include_router(create_ledger_router(app.state.compounding_ledger))

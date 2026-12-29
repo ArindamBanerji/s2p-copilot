@@ -49,14 +49,30 @@ def canonical(payload: dict) -> str:
     return json.dumps(payload, sort_keys=True, separators=(",", ":"), allow_nan=False)
 
 
+def category_gate(category: str, issued: int, v: int, correct: int) -> dict:
+    alpha = v / issued if issued else 0.0
+    q = correct / v if v else None
+    theta = compute_theta_min(alpha, v) if v else None
+    check = check_conservation(alpha, q, v, theta) if v else None
+    # Four units lost on an error, one gained on a correct choice.
+    opened = (v >= PartsIntelligenceConfig.verification_floor and check.status == "GREEN"
+              and q is not None and q >= PartsIntelligenceConfig.conservation_recent_q_threshold)
+    return dict(category=category, verified=v, alpha=alpha, q=q, theta=theta,
+                signal=float(check.signal) if check else 0.0, status="OPEN" if opened else "CLOSED")
+
+
+def build_profile(cfg: PartsIntelligenceConfig) -> ProfileScorer:
+    return ProfileScorer(mu=cfg.bootstrap_centroids.copy(), actions=list(cfg.actions),
+                         categories=list(cfg.categories), factors=list(cfg.factors),
+                         profile=cfg.get_calibration_profile(), eta_override=cfg.eta_override)
+
+
 class PartsScorer:
     def __init__(self, path: Path):
         self.path = path
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.config = cfg = PartsIntelligenceConfig()
-        profile = ProfileScorer(mu=cfg.bootstrap_centroids.copy(), actions=list(cfg.actions),
-                                categories=list(cfg.categories), factors=list(cfg.factors),
-                                profile=cfg.get_calibration_profile(), eta_override=cfg.eta_override)
+        profile = build_profile(cfg)
         # Read-only SDK predictions use this isolated adapter. All durable demo
         # state lives in the dedicated SQLite file, including the learned model.
         runtime_profile = resolve_profile(os.environ.get("PARTS_PROFILE") or resolve_profile(domain="s2p"))
@@ -99,16 +115,7 @@ class PartsScorer:
             FROM (SELECT receipt FROM decisions WHERE category=? ORDER BY rowid DESC LIMIT ?) d
             LEFT JOIN finals f ON f.receipt=d.receipt
         """, (category, self.config.conservation_recent_window)).fetchone()
-        v = counts["verified"]
-        alpha = v / counts["issued"] if counts["issued"] else 0.0
-        q = counts["correct"] / v if v else None
-        theta = compute_theta_min(alpha, v) if v else None
-        check = check_conservation(alpha, q, v, theta) if v else None
-        # Four units lost on an error, one gained on a correct choice.
-        opened = (v >= self.config.verification_floor and check.status == "GREEN"
-                  and q >= self.config.conservation_recent_q_threshold)
-        return dict(category=category, verified=v, alpha=alpha, q=q, theta=theta,
-                    signal=float(check.signal) if check else 0.0, status="OPEN" if opened else "CLOSED")
+        return category_gate(category, counts["issued"], counts["verified"], counts["correct"] or 0)
 
     def gates(self) -> dict:
         with self.transaction() as db:

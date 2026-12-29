@@ -1,0 +1,120 @@
+{
+  "provenance": "historical fixture",
+  "destination": "Store #7",
+  "donors": [
+    {
+      "rooftop": "Donor 1",
+      "observations": 6,
+      "ordered_lines": 14,
+      "filled_lines": 13,
+      "mature_units": 36,
+      "returned_units": 1
+    },
+    {
+      "rooftop": "Donor 2",
+      "observations": 6,
+      "ordered_lines": 14,
+      "filled_lines": 13,
+      "mature_units": 36,
+      "returned_units": 1
+    },
+    {
+      "rooftop": "Donor 3",
+      "observations": 6,
+      "ordered_lines": 14,
+      "filled_lines": 13,
+      "mature_units": 36,
+      "returned_units": 1
+    },
+    {
+      "rooftop": "Donor 4",
+      "observations": 6,
+      "ordered_lines": 14,
+      "filled_lines": 13,
+      "mature_units": 36,
+      "returned_units": 1
+    },
+    {
+      "rooftop": "Donor 5",
+      "observations": 7,
+      "ordered_lines": 14,
+      "filled_lines": 14,
+      "mature_units": 36,
+      "returned_units": 1
+    },
+    {
+      "rooftop": "Donor 6",
+      "observations": 7,
+      "ordered_lines": 15,
+      "filled_lines": 14,
+      "mature_units": 35,
+      "returned_units": 1
+    },
+    {
+      "rooftop": "Donor 7",
+      "observations": 7,
+      "ordered_lines": 15,
+      "filled_lines": 14,
+      "mature_units": 35,
+      "returned_units": 1
+    }
+  ],
+  "core_history": [
+    {
+      "part_number": "ELE-001",
+      "supplier_id": "supplier-union-reman",
+      "status": "outstanding",
+      "minimum_days": 14,
+      "maximum_days": null,
+      "resolved": 18,
+      "credited": 15
+    }
+  ],
+  "seed_observed_at": "2026-12-29T10:00:00Z",
+  "supplier_margin_history": {
+    "supplier-national-pdc": {
+      "net_sales": 10000,
+      "cost_of_sales": 5800
+    },
+    "supplier-regional-pdc": {
+      "net_sales": 10000,
+      "cost_of_sales": 5890
+    },
+    "supplier-metro-express": {
+      "net_sales": 10000,
+      "cost_of_sales": 6200
+    },
+    "supplier-value-brake": {
+      "net_sales": 10000,
+      "cost_of_sales": 6400
+    },
+    "supplier-route-seven": {
+      "net_sales": 10000,
+      "cost_of_sales": 6100
+    },
+    "supplier-cornerstone": {
+      "net_sales": 10000,
+      "cost_of_sales": 6350
+    },
+    "supplier-precision": {
+      "net_sales": 10000,
+      "cost_of_sales": 6250
+    },
+    "supplier-copperline": {
+      "net_sales": 10000,
+      "cost_of_sales": 6500
+    },
+    "supplier-union-reman": {
+      "net_sales": 10000,
+      "cost_of_sales": 6600
+    },
+    "supplier-lakeside": {
+      "net_sales": 10000,
+      "cost_of_sales": 7100
+    },
+    "supplier-northern": {
+      "net_sales": 10000,
+      "cost_of_sales": 6450
+    }
+  }
+}

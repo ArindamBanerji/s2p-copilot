@@ -1,6 +1,7 @@
 """Parts scoring axes, calibration and immutable bootstrap geometry."""
 
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -9,6 +10,10 @@ from gae import CalibrationProfile
 
 
 DATA_DIR = Path(__file__).resolve().parents[4] / "data"
+
+
+def receipt_path() -> Path:
+    return Path(os.environ.get("PARTS_DB_PATH", DATA_DIR / "parts_demo.db"))
 
 
 class PartsIntelligenceConfig:

@@ -1,16 +1,14 @@
 """Dealership parts endpoints, served alongside invoice procurement."""
 
-import os
 from datetime import timezone
 from functools import lru_cache
-from pathlib import Path
 from typing import Annotated, Literal
 
 from copilot_sdk.config import GraphConfigError
 from fastapi import APIRouter, Depends, Header, HTTPException
 from pydantic import AfterValidator, AwareDatetime, BaseModel, ConfigDict, Field, StringConstraints, field_validator
 
-from app.domains.parts.config import DATA_DIR, PartsIntelligenceConfig
+from app.domains.parts.config import PartsIntelligenceConfig, receipt_path
 from app.domains.parts.scorer import PartsConflict, PartsScorer
 
 
@@ -121,7 +119,7 @@ class Health(PartsModel):
 @lru_cache(maxsize=1)
 def get_parts_scorer() -> PartsScorer:
     try:
-        return PartsScorer(Path(os.environ.get("PARTS_DB_PATH", DATA_DIR / "parts_demo.db")))
+        return PartsScorer(receipt_path())
     except GraphConfigError as exc:
         raise HTTPException(503, "Parts graph configuration unavailable for this profile") from exc
 
